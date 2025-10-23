@@ -27,7 +27,7 @@ test('Login with correct credentials and Verify order creation page', async ({})
   // verify at least few elements on the order creation page
 })
 
-test('login and create order', async ({}) => {
+test('Login and create order', async ({}) => {
   // implement test
 })
 
